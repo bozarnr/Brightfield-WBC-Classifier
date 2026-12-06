@@ -1,0 +1,7 @@
+{
+  "neutrophil": "granulocyte",
+  "granulocyte_dim": "granulocyte",
+  "lymphocyte": "lymphocyte",
+  "monocyte": "monocyte",
+  "rbc": "rbc"
+}

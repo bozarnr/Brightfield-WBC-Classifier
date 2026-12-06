@@ -1,0 +1,30 @@
+# Python / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local raw datasets, generated outputs, and binary dumps (never commit)
+data/
+outputs/
+submissions/
+submission_bundle/
+final_submit_pack/
+predictions.csv
+*.npz
+*.parquet
+*.pdf
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
